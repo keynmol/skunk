@@ -82,11 +82,11 @@ lazy val commonSettings = Seq(
   // Compilation
   scalacOptions -= "-language:experimental.macros", // doesn't work cross-version
   Compile / doc / scalacOptions --= Seq("-Werror"),
-  Compile / doc / scalacOptions ++= Seq(
-    "-groups",
-    "-sourcepath", (LocalRootProject / baseDirectory).value.getAbsolutePath,
-    "-doc-source-url", "https://github.com/tpolecat/skunk/blob/v" + version.value + "€{FILE_PATH}.scala",
-  ),
+  // Compile / doc / scalacOptions ++= Seq(
+  //   "-groups",
+  //   "-sourcepath", (LocalRootProject / baseDirectory).value.getAbsolutePath,
+  //   "-doc-source-url", "https://github.com/tpolecat/skunk/blob/v" + version.value + "€{FILE_PATH}.scala",
+  // ),
 
   // Coverage Exclusions
   coverageExcludedPackages := "ffstest.*;tests.*;example.*",
